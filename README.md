@@ -1,62 +1,31 @@
-I<h1 align="center">Hi 👋, I'm Goutam</h1>
+<div align="center">
 
-<p align="center">
-  A curious developer who loves building cool stuff, exploring new tech,  
-  and levelling up every single day. ✨
-</p>
+# नमस्ते, I’m Goutam Patidar
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Goutampatidar1/Goutampatidar1/main/2a281533-9665-4666-8669-f05940e44f0c.png" 
-       width="400" style="border-radius: 10px;">
-</p>
+**Full-stack developer · Indore, India**
 
----
+I build Hindi and English shopping experiences and the tools sellers use behind the scenes.
 
-### 🚀 Tech Stack
+[OHO E-Bazar](https://github.com/Goutampatidar1/test) · [Storefront walkthrough](https://github.com/Goutampatidar1/test/tree/main/OhoEBazarWebsite) · [LinkedIn](https://www.linkedin.com/in/goutam-patidar-103163205)
 
-<p align="left">
+</div>
 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+## How I built a bilingual storefront
 
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+[OHO E-Bazar](https://github.com/Goutampatidar1/test) brings products, local sellers and bookable venues into one marketplace. I [merged the public storefront](https://github.com/Goutampatidar1/test/pull/1) as a separate React app so the team could change the shopping experience independently of the seller and admin panels.
 
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+Three decisions shaped the site.
 
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+- **Start in Hindi.** Shoppers can switch to English and keep that choice on their next visit. [See the language provider](https://github.com/Goutampatidar1/test/blob/main/OhoEBazarWebsite/src/i18n/LanguageProvider.tsx).
+- **Keep the catalogue usable without 3D.** A still product arrangement takes the place of the WebGL scene on smaller screens and when someone prefers reduced motion. [Explore the motion design](https://github.com/Goutampatidar1/test/tree/main/OhoEBazarWebsite#motion-and-3d).
+- **Make sample content clear.** The site labels representative images and keeps development fixtures out of production. [Read the data rules](https://github.com/Goutampatidar1/test/tree/main/OhoEBazarWebsite#data-rules).
 
-  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=tensorflow&logoColor=white" />
+## What I work with
 
-</p>
+| Area | Tools |
+| --- | --- |
+| Web interfaces | React, TypeScript, Vite, GSAP, React Three Fiber |
+| Services and data | Node.js, Express, MongoDB |
+| Computer vision | Python, PyTorch · [Face recognition project](https://github.com/Goutampatidar1/Face_recogition) |
 
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=24&color=5CF7F7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Python+%7C+PHP+%7C+ML+Enthusiast;Always+Learning+New+Things+🚀">
-</p>
-
----
-
-### 🛠️ Languages & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,html,css,js,react,nodejs,express,mysql,mongodb,git,github,linux,vscode,figma" />
-</p>
-
----
-
-
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Goutampatidar1&layout=compact&theme=tokyonight&border_radius=10" />
-</p>
-
----
-
-
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Goutampatidar1&show_icons=true&theme=tokyonight&border_radius=10" />
-</p>
-
-
-
-
+If you spot a translation that feels unnatural, [open an issue](https://github.com/Goutampatidar1/test/issues/new) with the screen name, the current wording and the phrase you would use.
